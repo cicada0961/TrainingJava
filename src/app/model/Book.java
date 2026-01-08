@@ -2,7 +2,7 @@ package app.model;
 
 import java.util.Objects;
 
-public class Book {
+public class Book implements Identifiable {
     private final int id;
     private final String title;
     private final String author;

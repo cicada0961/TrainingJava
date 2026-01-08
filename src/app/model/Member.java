@@ -2,7 +2,7 @@ package app.model;
 
 import java.util.Objects;
 
-public class Member {
+public class Member implements Identifiable {
     // Member
     //int id
     //String name
